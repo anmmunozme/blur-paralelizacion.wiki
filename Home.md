@@ -1,0 +1,3 @@
+Bienvenido a blur-paralelizacion wiki!
+
+El efecto blur...
