@@ -1,4 +1,6 @@
-**Bienvenido a la wiki de blur-paralelización!**
+Bienvenido a la wiki de blur-paralelización!
+
+# Paralelización al efecto blur
 
 En este repositorio se encuentran diferentes métodos de paralelización aplicados al método de desenfoque blur para imágenes, se explican diferencias entre los métodos Posix, OpenMp y CUDA, así como conveniencia a la hora de implementación de la computación paralela en problemas similares.
 
